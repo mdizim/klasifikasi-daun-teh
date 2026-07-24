@@ -1,0 +1,6 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['1-2 Days', '3-4 Days', '5-7 Days', '7+ Days']
